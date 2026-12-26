@@ -8,6 +8,10 @@ full-text search. Built with vanilla HTML/CSS/JavaScript on a Supabase backend.
 
 [**Open the live demo**](https://day-log-pwa.vercel.app) · [Architecture](docs/ARCHITECTURE.md) · [Setup guide](docs/SETUP.md)
 
+<p align="center">
+  <img src="docs/images/sign-in.png" alt="DayLog's sign-in screen on an iPhone-sized display" width="300">
+</p>
+
 - **Frontend:** static HTML + CSS + ES-module JavaScript (no build step)
 - **Backend:** Supabase — Auth, Postgres, Storage, Edge Functions
 - **Source of truth:** Supabase. IndexedDB is a cache only.
@@ -36,7 +40,7 @@ full-text search. Built with vanilla HTML/CSS/JavaScript on a Supabase backend.
 ## Project structure
 
 ```
-daylog-pwa-rebuild/
+DayLog-PWA/
 ├── index.html                 App shell + iOS/PWA metadata
 ├── styles.css                 iPhone-first design system (light/dark)
 ├── manifest.json              PWA manifest
